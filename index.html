@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Primor Toldos e Coberturas | Orçamento - Engenho Novo RJ</title>
+  
+  <!-- Fontes & Ícones -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg-dark: #0d121a;
+      --bg-card: #151d2a;
+      --gold: #d4af37;
+      --gold-hover: #b8972e;
+      --gold-light: #f9f3e5;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --white: #ffffff;
+      --gray-light: #f8fafc;
+      --border-color: #e2e8f0;
+      --whatsapp: #25d366;
+      --whatsapp-dark: #1eb757;
+      --shadow-premium: 0 20px 40px -15px rgba(0,0,0,0.07);
+      --radius: 12px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--gray-light);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    /* BARRA SUPERIOR */
+    .top-announcement {
+      background: var(--gold);
+      color: #0d121a;
+      text-align: center;
+      padding: 0.45rem 1rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* HEADER */
+    header {
+      background: var(--white);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid var(--border-color);
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      color: var(--bg-dark);
+      text-transform: uppercase;
+    }
+
+    .brand-title span {
+      color: var(--gold);
+    }
+
+    .brand-sub {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .btn-header {
+      background: var(--bg-dark);
+      color: var(--white);
+      padding: 0.65rem 1.4rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .btn-header:hover {
+      background: var(--gold);
+      color: var(--bg-dark);
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      background: linear-gradient(135deg, #090d13 0%, #172233 100%);
+      color: var(--white);
+      padding: 4rem 5% 5rem;
+    }
+
+    .hero-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(212, 175, 55, 0.15);
+      color: var(--gold);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      padding: 0.4rem 1rem;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-content h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 2.6rem;
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-content h1 span {
+      color: var(--gold);
+    }
+
+    .hero-content p {
+      color: #94a3b8;
+      font-size: 1.05rem;
+      margin-bottom: 2rem;
+      font-weight: 300;
+    }
+
+    .hero-tags-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .hero-tag-item {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.85rem;
+      color: #cbd5e1;
+    }
+
+    .hero-tag-item i {
+      color: var(--gold);
+    }
+
+    /* FORMULÁRIO DE SIMULAÇÃO */
+    .quote-box {
+      background: var(--white);
+      color: var(--text-main);
+      padding: 2.2rem;
+      border-radius: 16px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .quote-box h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--bg-dark);
+      margin-bottom: 0.2rem;
+    }
+
+    .quote-box p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 1.3rem;
+    }
+
+    .input-group {
+      margin-bottom: 0.9rem;
+    }
+
+    .input-group label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 0.35rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .input-group select, .input-group input {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border: 1.5px solid var(--border-color);
+      border-radius: 8px;
+      font-size: 0.92rem;
+      color: var(--text-main);
+      outline: none;
+      background: #fafafa;
+      transition: all 0.3s;
+    }
+
+    .input-group select:focus, .input-group input:focus {
+      border-color: var(--gold);
+      background: var(--white);
+      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+    }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--whatsapp);
+      color: var(--white);
+      border: none;
+      padding: 1rem;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: all 0.3s;
+      margin-top: 1rem;
+    }
+
+    .btn-submit:hover {
+      background: var(--whatsapp-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35);
+    }
+
+    /* SEÇÃO DE ESCOLHA VISUAL / CATÁLOGO */
+    .selection-section {
+      max-width: 1200px;
+      margin: 4.5rem auto;
+      padding: 0 5%;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .section-header h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 2.2rem;
+      color: var(--bg-dark);
+      margin-bottom: 0.4rem;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.8rem;
+    }
+
+    .product-select-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-premium);
+      border: 2px solid transparent;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .product-select-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 22px 35px -10px rgba(0,0,0,0.12);
+      border-color: rgba(212, 175, 55, 0.4);
+    }
+
+    .product-select-card.active {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.25);
+    }
+
+    .product-select-card.active .card-action-btn {
+      background: var(--gold);
+      color: var(--bg-dark);
+      font-weight: 700;
+    }
+
+    .img-wrapper {
+      height: 220px;
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+      background: #e2e8f0;
+    }
+
+    .img-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+
+    .product-select-card:hover .img-wrapper img {
+      transform: scale(1.05);
+    }
+
+    .category-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(13, 18, 26, 0.88);
+      color: var(--gold);
+      padding: 0.25rem 0.7rem;
+      border-radius: 4px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      backdrop-filter: blur(4px);
+    }
+
+    .product-info {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .product-info h3 {
+      font-size: 1.15rem;
+      color: var(--bg-dark);
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+
+    .product-info p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 1.3rem;
+      flex-grow: 1;
+    }
+
+    .card-action-btn {
+      background: var(--gray-light);
+      border: 1px solid var(--border-color);
+      color: var(--bg-dark);
+      padding: 0.7rem;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.82rem;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: 0.3s;
+    }
+
+    /* GALERIA DE PROJETOS REAIS */
+    .gallery-section {
+      background: #ffffff;
+      padding: 5rem 5%;
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .gallery-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .gallery-item {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+      border: 1px solid var(--border-color);
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 30px rgba(0,0,0,0.12);
+    }
+
+    .gallery-img-box {
+      height: 210px;
+      width: 100%;
+      overflow: hidden;
+      position: relative;
+      background: #e2e8f0;
+    }
+
+    .gallery-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery-item:hover .gallery-img-box img {
+      transform: scale(1.06);
+    }
+
+    .gallery-caption {
+      padding: 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .gallery-caption h4 {
+      font-size: 1rem;
+      color: var(--bg-dark);
+      font-weight: 700;
+    }
+
+    .gallery-caption p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .gallery-btn-wa {
+      margin-top: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: #f1f5f9;
+      color: var(--bg-dark);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.55rem;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+
+    .gallery-btn-wa:hover {
+      background: var(--gold);
+      color: #000;
+    }
+
+    /* CARD LOCALIZAÇÃO / ENGENHO NOVO */
+    .location-card {
+      background: var(--bg-dark);
+      color: var(--white);
+      border-radius: 20px;
+      max-width: 1200px;
+      margin: 5rem auto;
+      padding: 3.5rem;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .location-info h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.8rem;
+      color: var(--gold);
+      margin-bottom: 0.8rem;
+    }
+
+    .location-info p {
+      color: #94a3b8;
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .info-rows {
+      list-style: none;
+    }
+
+    .info-rows li {
+      margin-bottom: 0.8rem;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #e2e8f0;
+      font-size: 0.95rem;
+    }
+
+    .info-rows i {
+      color: var(--gold);
+      width: 20px;
+    }
+
+    .direct-cta {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      border-radius: 12px;
+      padding: 2.2rem;
+      text-align: center;
+    }
+
+    .direct-cta span {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gold);
+      margin-bottom: 0.4rem;
+    }
+
+    .direct-cta h4 {
+      font-size: 1.5rem;
+      color: var(--white);
+      margin-bottom: 1.2rem;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #070a0e;
+      color: #64748b;
+      padding: 2.5rem 5%;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    footer a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    /* BOTÃO FLUTUANTE */
+    .floating-wa {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: var(--whatsapp);
+      color: #fff;
+      border-radius: 50px;
+      padding: 12px 22px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      text-decoration: none;
+      z-index: 999;
+      transition: 0.3s;
+    }
+
+    .floating-wa:hover {
+      background: var(--whatsapp-dark);
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 900px) {
+      .hero-container { grid-template-columns: 1fr; }
+      .location-card { grid-template-columns: 1fr; padding: 2rem; }
+      .hero-content h1 { font-size: 2.1rem; }
+      .nav-links { display: none; }
+      .floating-wa span { display: none; }
+      .floating-wa { padding: 15px; border-radius: 50%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR -->
+  <div class="top-announcement">
+    <i class="fas fa-shield-alt"></i> ATENDIMENTO E ORÇAMENTOS SOB MEDIDA NO ENGENHO NOVO E EM TODO O RIO DE JANEIRO
+  </div>
+
+  <!-- CABEÇALHO -->
+  <header>
+    <div>
+      <div class="brand-title">Primor <span>Toldos</span></div>
+      <div class="brand-sub">Engenho Novo • Rio de Janeiro</div>
+    </div>
+    
+    <div class="nav-links">
+      <a href="#simulador">Simular Orçamento</a>
+      <a href="#modelos">Modelos</a>
+      <a href="#galeria">Trabalhos Realizados</a>
+    </div>
+
+    <a href="#simulador" class="btn-header">
+      <i class="fab fa-whatsapp"></i> Solicitar Orçamento
+    </a>
+  </header>
+
+  <!-- HERO SECTION COM FORMULÁRIO DE SIMULAÇÃO -->
+  <section class="hero-section" id="simulador">
+    <div class="hero-container">
+      
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-gem"></i> Alto Padrão em Toldos e Coberturas
+        </div>
+        <h1>Escolha seu Modelo e Solicite seu <span>Orçamento</span></h1>
+        <p>Atendimento exclusivo via WhatsApp. Escolha abaixo a solução ideal para proteger sua residência ou empresa com beleza e durabilidade.</p>
+        
+        <div class="hero-tags-list">
+          <div class="hero-tag-item"><i class="fas fa-check-circle"></i> Visita Técnica e Medição</div>
+          <div class="hero-tag-item"><i class="fas fa-check-circle"></i> Engenho Novo e Todo RJ</div>
+          <div class="hero-tag-item"><i class="fas fa-check-circle"></i> Projetos Personalizados</div>
+        </div>
+      </div>
+
+      <!-- FORMULÁRIO INTELIGENTE -->
+      <div class="quote-box">
+        <h3>Simulação Rápida</h3>
+        <p>Preencha os dados e receba o retorno com fotos e detalhes no WhatsApp</p>
+
+        <form id="quoteForm" onsubmit="enviarWhatsApp(event)">
+          
+          <div class="input-group">
+            <label for="nome">Seu Nome</label>
+            <input type="text" id="nome" placeholder="Digite seu nome" required />
+          </div>
+
+          <div class="input-group">
+            <label for="produto">Modelo Selecionado</label>
+            <select id="produto" required>
+              <option value="Toldo Articulado / Retrátil">Toldo Articulado / Retrátil</option>
+              <option value="Toldo para Janela">Toldo para Janela</option>
+              <option value="Toldo de Varanda">Toldo de Varanda</option>
+              <option value="Cobertura de Policarbonato">Cobertura de Policarbonato</option>
+              <option value="Cobertura de Alumínio">Cobertura de Alumínio</option>
+              <option value="Cobertura Fixa de Lona">Cobertura Fixa de Lona</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="local">Local da Instalação</label>
+            <select id="local" required>
+              <option value="Residencial (Casa / Apartamento)">Residencial (Casa / Apartamento)</option>
+              <option value="Fachada Comercial / Loja / Shopping">Fachada Comercial / Loja / Shopping</option>
+              <option value="Janela / Quarto / Sala">Janela / Quarto / Sala</option>
+              <option value="Varanda / Sacada">Varanda / Sacada</option>
+              <option value="Área Gourmet / Churrasqueira / Piscina">Área Gourmet / Churrasqueira / Piscina</option>
+              <option value="Garagem / Estacionamento / Rampa / Terraço">Garagem / Estacionamento / Rampa / Terraço</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="bairro">Seu Bairro / Cidade</label>
+            <input type="text" id="bairro" placeholder="Ex: Engenho Novo, Meier, Tijuca..." required />
+          </div>
+
+          <button type="submit" class="btn-submit">
+            <i class="fab fa-whatsapp"></i> Solicitar Orçamento no WhatsApp
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SELETOR VISUAL DE PRODUTOS COM SUAS FOTOS DIRETAS -->
+  <section class="selection-section" id="modelos">
+    <div class="section-header">
+      <h2>Selecione o Modelo Desejado</h2>
+      <p>Clique no card para selecionar e preencher seu orçamento automaticamente</p>
+    </div>
+
+    <div class="products-grid">
+      
+      <!-- PRODUTO 1: TOLDO ARTICULADO -->
+      <div class="product-select-card active" onclick="selecionarProduto('Toldo Articulado / Retrátil', this)">
+        <div class="img-wrapper">
+          <span class="category-badge">Retrátil & Moderno</span>
+          <img src="imagens/toldo-articulado.jpg" alt="Toldo Articulado e Retrátil" />
+        </div>
+        <div class="product-info">
+          <h3>Toldo Articulado</h3>
+          <p>Braços articulados com projeção livre (sem colunas), acionamento manual por manivela ou motorizado. Ideal para fachadas e áreas abertas.</p>
+          <div class="card-action-btn">
+            <i class="fas fa-mouse-pointer"></i> Escolher Este Modelo
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUTO 2: TOLDO DE JANELA -->
+      <div class="product-select-card" onclick="selecionarProduto('Toldo para Janela', this)">
+        <div class="img-wrapper">
+          <span class="category-badge">Janelas & Fachadas</span>
+          <img src="imagens/toldo-janela.jpg" alt="Toldo de Janela Fixo ou Retrátil em Lona" />
+        </div>
+        <div class="product-info">
+          <h3>Toldo para Janela</h3>
+          <p>Design tipo capota com fechamento lateral para proteção total contra vento, chuva e incidência solar em quartos e salas.</p>
+          <div class="card-action-btn">
+            <i class="fas fa-mouse-pointer"></i> Escolher Este Modelo
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUTO 3: TOLDO DE VARANDA -->
+      <div class="product-select-card" onclick="selecionarProduto('Toldo de Varanda', this)">
+        <div class="img-wrapper">
+          <span class="category-badge">Varandas & Sacadas</span>
+          <img src="imagens/toldo-varanda.jpg" alt="Toldo de Varanda e Sacada" />
+        </div>
+        <div class="product-info">
+          <h3>Toldo de Varanda</h3>
+          <p>Braços retráteis ou cortina vertical, ideal para controle solar, chuva e privacidade em sacadas e apartamentos.</p>
+          <div class="card-action-btn">
+            <i class="fas fa-mouse-pointer"></i> Escolher Este Modelo
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUTO 4: COBERTURA DE POLICARBONATO -->
+      <div class="product-select-card" onclick="selecionarProduto('Cobertura de Policarbonato', this)">
+        <div class="img-wrapper">
+          <span class="category-badge">Estrutura Curva / Arco</span>
+          <img src="imagens/cobertura-policarbonato.jpg" alt="Cobertura de Policarbonato em Arco para Rampas e Garagens" />
+        </div>
+        <div class="product-info">
+          <h3>Cobertura de Policarbonato</h3>
+          <p>Estruturas em arco ou retas para rampas, garagens e entradas com bloqueio de raios UV e iluminação natural.</p>
+          <div class="card-action-btn">
+            <i class="fas fa-mouse-pointer"></i> Escolher Este Modelo
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUTO 5: COBERTURA DE ALUMÍNIO -->
+      <div class="product-select-card" onclick="selecionarProduto('Cobertura de Alumínio', this)">
+        <div class="img-wrapper">
+          <span class="category-badge">Estrutura Metálica / Telha</span>
+          <img src="imagens/cobertura-aluminio.jpg" alt="Cobertura de Alumínio Estrutural para Terraços e Garagens" />
+        </div>
+        <div class="product-info">
+          <h3>Cobertura de Alumínio</h3>
+          <p>Estrutura reforçada e telhas de alumínio termoacústicas, excelente para terraços, pátios e garagens com alta durabilidade contra intempéries.</p>
+          <div class="card-action-btn">
+            <i class="fas fa-mouse-pointer"></i> Escolher Este Modelo
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUTO 6: COBERTURA FIXA DE LONA -->
+      <div class="product-select-card" onclick="selecionarProduto('Cobertura Fixa de Lona', this)">
+        <div class="img-wrapper">
+          <span class="category-badge">Áreas Externas & Lazer</span>
+          <img src="imagens/cobertura-lona.jpg" alt="Cobertura Fixa de Lona para Áreas Gourmet e Piscinas" />
+        </div>
+        <div class="product-info">
+          <h3>Cobertura Fixa de Lona</h3>
+          <p>Estrutura fixa abaulada ideal para áreas de lazer, quiosques, bares de piscina e espaços gourmet com excelente acabamento.</p>
+          <div class="card-action-btn">
+            <i class="fas fa-mouse-pointer"></i> Escolher Este Modelo
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GALERIA COMPLETA DE PROJETOS REALIZADOS (TODAS AS FOTOS REAIS) -->
+  <section class="gallery-section" id="galeria">
+    <div class="gallery-container">
+      <div class="section-header">
+        <h2>Trabalhos Realizados</h2>
+        <p>Veja algumas das nossas instalações reais entregues no Rio de Janeiro</p>
+      </div>
+
+      <div class="gallery-grid">
+        
+        <!-- Foto 1 -->
+        <div class="gallery-item">
+          <div class="gallery-img-box">
+            <img src="imagens/galeria-1.jpg" alt="Toldo fixo residencial sobre janelas" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Toldo Fixo Residencial</h4>
+            <p>Acabamento arredondado sobre janelas, proteção contra sol e chuva.</p>
+            <a href="https://wa.me/5521981382874?text=Ol%C3%A1%2C%20gostei%20do%20projeto%20de%20*Toldo%20Fixo%20Residencial*%20e%20gostaria%20de%20um%20or%C3%A7amento!" target="_blank" class="gallery-btn-wa">
+              <i class="fab fa-whatsapp"></i> Orçar Este Projeto
+            </a>
+          </div>
+        </div>
+
+        <!-- Foto 2 -->
+        <div class="gallery-item">
+          <div class="gallery-img-box">
+            <img src="imagens/galeria-2.jpg" alt="Cobertura de alumínio em terraço" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Cobertura de Alumínio em Terraço</h4>
+            <p>Estrutura ampla e reforçada para área externa coberta.</p>
+            <a href="https://wa.me/5521981382874?text=Ol%C3%A1%2C%20gostei%20do%20projeto%20de%20*Cobertura%20de%20Alum%C3%ADnio%20em%20Terra%C3%A7o*%20e%20gostaria%20de%20um%20or%C3%A7amento!" target="_blank" class="gallery-btn-wa">
+              <i class="fab fa-whatsapp"></i> Orçar Este Projeto
+            </a>
+          </div>
+        </div>
+
+        <!-- Foto 3 -->
+        <div class="gallery-item">
+          <div class="gallery-img-box">
+            <img src="imagens/galeria-3.jpg" alt="Cobertura de policarbonato sobre janelas" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Cobertura de Policarbonato</h4>
+            <p>Estrutura em arco com total luminosidade e proteção contra chuva.</p>
+            <a href="https://wa.me/5521981382874?text=Ol%C3%A1%2C%20gostei%20do%20projeto%20de%20*Cobertura%20de%20Policarbonato*%20e%20gostaria%20de%20um%20or%C3%A7amento!" target="_blank" class="gallery-btn-wa">
+              <i class="fab fa-whatsapp"></i> Orçar Este Projeto
+            </a>
+          </div>
+        </div>
+
+        <!-- Foto 4 -->
+        <div class="gallery-item">
+          <div class="gallery-img-box">
+            <img src="imagens/galeria-4.jpg" alt="Toldo comercial personalizado com logotipo" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Toldo Comercial Personalizado</h4>
+            <p>Identidade visual impressa direto na lona, para fachadas de lojas.</p>
+            <a href="https://wa.me/5521981382874?text=Ol%C3%A1%2C%20gostei%20do%20projeto%20de%20*Toldo%20Comercial%20Personalizado*%20e%20gostaria%20de%20um%20or%C3%A7amento!" target="_blank" class="gallery-btn-wa">
+              <i class="fab fa-whatsapp"></i> Orçar Este Projeto
+            </a>
+          </div>
+        </div>
+
+        <!-- Foto 5 -->
+        <div class="gallery-item">
+          <div class="gallery-img-box">
+            <img src="imagens/galeria-5.jpg" alt="Toldo comercial fixo em fachada de loja" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Toldo Fixo para Fachada</h4>
+            <p>Cobertura completa com identidade visual para comércios.</p>
+            <a href="https://wa.me/5521981382874?text=Ol%C3%A1%2C%20gostei%20do%20projeto%20de%20*Toldo%20Fixo%20para%20Fachada*%20e%20gostaria%20de%20um%20or%C3%A7amento!" target="_blank" class="gallery-btn-wa">
+              <i class="fab fa-whatsapp"></i> Orçar Este Projeto
+            </a>
+          </div>
+        </div>
+
+        <!-- Foto 6 -->
+        <div class="gallery-item">
+          <div class="gallery-img-box">
+            <img src="imagens/galeria-6.jpg" alt="Conjunto de toldos comerciais em fachada de prédio" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Conjunto de Toldos Comerciais</h4>
+            <p>Instalação em grande escala para fachadas de estabelecimentos.</p>
+            <a href="https://wa.me/5521981382874?text=Ol%C3%A1%2C%20gostei%20do%20projeto%20de%20*Conjunto%20de%20Toldos%20Comerciais*%20e%20gostaria%20de%20um%20or%C3%A7amento!" target="_blank" class="gallery-btn-wa">
+              <i class="fab fa-whatsapp"></i> Orçar Este Projeto
+            </a>
+          </div>
+        </div>
+
+        <!-- Foto 7 -->
+        <div class="gallery-item">
+          <div class="gallery-img-box">
+            <img src="imagens/galeria-7.jpg" alt="Toldos em esquina comercial" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Toldos em Esquina Comercial</h4>
+            <p>Solução sob medida para bares e estabelecimentos de esquina.</p>
+            <a href="https://wa.me/5521981382874?text=Ol%C3%A1%2C%20gostei%20do%20projeto%20de%20*Toldos%20em%20Esquina%20Comercial*%20e%20gostaria%20de%20um%20or%C3%A7amento!" target="_blank" class="gallery-btn-wa">
+              <i class="fab fa-whatsapp"></i> Orçar Este Projeto
+            </a>
+          </div>
+        </div>
+
+        <!-- Foto 8 -->
+        <div class="gallery-item">
+          <div class="gallery-img-box">
+            <img src="imagens/galeria-8.jpg" alt="Toldo articulado residencial em área externa" />
+          </div>
+          <div class="gallery-caption">
+            <h4>Toldo Articulado Residencial</h4>
+            <p>Conforto e sombra para área externa e de convivência.</p>
+            <a href="https://wa.me/5521981382874?text=Ol%C3%A1%2C%20gostei%20do%20projeto%20de%20*Toldo%20Articulado%20Residencial*%20e%20gostaria%20de%20um%20or%C3%A7amento!" target="_blank" class="gallery-btn-wa">
+              <i class="fab fa-whatsapp"></i> Orçar Este Projeto
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CARD DE INFORMAÇÕES & ENGENHO NOVO -->
+  <div class="location-card">
+    <div class="location-info">
+      <h3>Primor Toldos e Coberturas</h3>
+      <p>Sua referência em toldos sob medida no Engenho Novo, atendendo com agilidade todo o município do Rio de Janeiro.</p>
+      
+      <ul class="info-rows">
+        <li><i class="fas fa-map-marker-alt"></i> <strong>Sede:</strong> Engenho Novo - Rio de Janeiro / RJ</li>
+        <li><i class="fab fa-whatsapp"></i> <strong>Atendimento WhatsApp:</strong> (21) 98138-2874</li>
+        <li><i class="fab fa-instagram"></i> <strong>Instagram Oficial:</strong> @primortoldoecoberturas</li>
+      </ul>
+    </div>
+
+    <div class="direct-cta">
+      <span>Atendimento Imediato</span>
+      <h4>(21) 98138-2874</h4>
+      <a href="https://wa.me/5521981382874?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20com%20a%20Primor%20Toldos" target="_blank" class="btn-submit" style="text-decoration: none; margin: 0;">
+        <i class="fab fa-whatsapp"></i> Falar Agora no WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; Primor Toldos e Coberturas - Engenho Novo / RJ. Todos os direitos reservados.</p>
+    <p style="margin-top: 5px;">Siga-nos no Instagram: <a href="https://www.instagram.com/primortoldoecoberturas/" target="_blank">@primortoldoecoberturas</a></p>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE DE WHATSAPP -->
+  <a href="https://wa.me/5521981382874?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20com%20a%20Primor%20Toldos" target="_blank" class="floating-wa" title="Pedir Orçamento">
+    <i class="fab fa-whatsapp" style="font-size: 1.4rem;"></i>
+    <span>Orçamento Online</span>
+  </a>
+
+  <!-- SCRIPT -->
+  <script>
+    function selecionarProduto(nomeProduto, element) {
+      const select = document.getElementById('produto');
+      select.value = nomeProduto;
+      
+      const cards = document.querySelectorAll('.product-select-card');
+      cards.forEach(card => card.classList.remove('active'));
+      
+      if(element) {
+        element.classList.add('active');
+      }
+      
+      document.getElementById('simulador').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function enviarWhatsApp(e) {
+      e.preventDefault();
+      
+      const nome = document.getElementById('nome').value.trim();
+      const produto = document.getElementById('produto').value;
+      const local = document.getElementById('local').value;
+      const bairro = document.getElementById('bairro').value.trim();
+      
+      const mensagem = `Olá, me chamo *${nome}*!%0A%0A` +
+                       `Gostaria de solicitar um *Orçamento* com a Primor Toldos:%0A` +
+                       `• *Modelo de Interesse:* ${produto}%0A` +
+                       `• *Tipo de Local:* ${local}%0A` +
+                       `• *Bairro/Região:* ${bairro}%0A%0A` +
+                       `Poderiam me passar mais informações?`;
+                       
+      window.open(`https://wa.me/5521981382874?text=${mensagem}`, '_blank');
+    }
+  </script>
+</body>
+</html>
